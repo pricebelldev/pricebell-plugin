@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "pricebell": {
+      "type": "streamable-http",
+      "url": "https://www.pricebell.dev/api/mcp"
+    }
+  }
+}

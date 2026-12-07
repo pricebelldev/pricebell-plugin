@@ -1,0 +1,21 @@
+{
+  "name": "pricebell",
+  "version": "1.0.0",
+  "description": "Track Google Shopping prices in 33 countries: search Google Shopping, add products to your PriceBell watchlist, read their price history and sellers, compare countries and get alerted when a price drops or reaches your target.",
+  "author": {
+    "name": "PriceBell",
+    "email": "contact@pricebell.dev",
+    "url": "https://www.pricebell.dev"
+  },
+  "homepage": "https://www.pricebell.dev/docs",
+  "repository": "https://github.com/pricebelldev/pricebell-plugin",
+  "license": "Unlicense",
+  "keywords": [
+    "google shopping",
+    "price tracker",
+    "price history",
+    "price alerts",
+    "price comparison",
+    "shopping"
+  ]
+}

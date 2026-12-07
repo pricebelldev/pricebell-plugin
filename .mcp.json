@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "pricebell": {
+      "type": "http",
+      "url": "https://www.pricebell.dev/api/mcp",
+      "auth": "oauth"
+    }
+  }
+}
